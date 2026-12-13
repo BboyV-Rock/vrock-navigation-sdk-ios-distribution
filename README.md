@@ -15,7 +15,7 @@ You can download the package and evaluate routing in Debug without a VRock activ
 In Xcode, choose **File → Add Package Dependencies** and enter the package URL. Select release `0.1.0` and add the products used by your app target.
 
 ```text
-https://github.com/BboyV-Rock/vrock-navigation-ios-distribution.git
+https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git
 ```
 
 | Product | Provides |
