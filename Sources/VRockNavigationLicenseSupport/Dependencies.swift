@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationLicense binary.
+// Links the dependencies for VRockNavigationLicense.

@@ -36,71 +36,157 @@ let package = Package(
                 .copy("Resources/vrock-navigation-ios-sdk_VRockNavigationVoice.bundle"),
             ]
         ),
-        .target(name: "VRockNavigationCoreSupport", dependencies: ["VRockNavigationCore", "VRockNavigationLicenseSupport", "VRockNavigationResources"]),
-        .target(name: "VRockNavigationLicenseSupport", dependencies: ["VRockNavigationLicense", "VRockNavigationNetworkingSupport", "VRockNavigationBuildConfiguration", "VRockNavigationResources"]),
-        .target(name: "VRockNavigationNetworkingSupport", dependencies: ["VRockNavigationNetworking", .product(name: "Moya", package: "Moya"), .product(name: "Alamofire", package: "Alamofire")]),
-        .target(name: "VRockNavigationRoutingOSRMSupport", dependencies: ["VRockNavigationRoutingOSRM", "VRockNavigationCoreSupport", "VRockNavigationLicenseSupport", "VRockNavigationNetworkingSupport", .product(name: "Moya", package: "Moya"), "VRockNavigationResources"]),
-        .target(name: "VRockNavigationRoutingGoogleSupport", dependencies: ["VRockNavigationRoutingGoogle", "VRockNavigationCoreSupport", "VRockNavigationLicenseSupport", "VRockNavigationNetworkingSupport", .product(name: "Moya", package: "Moya"), "VRockNavigationResources"]),
-        .target(name: "VRockNavigationMapLibreSupport", dependencies: ["VRockNavigationMapLibre", "VRockNavigationCoreSupport", .product(name: "MapLibre", package: "maplibre-gl-native-distribution"), "VRockNavigationResources"]),
-        .target(name: "VRockNavigationGoogleMapsSupport", dependencies: ["VRockNavigationGoogleMaps", "VRockNavigationCoreSupport", .product(name: "GoogleMaps", package: "ios-maps-sdk"), "VRockNavigationResources"]),
-        .target(name: "VRockNavigationSwiftUISupport", dependencies: ["VRockNavigationSwiftUI", "VRockNavigationCoreSupport"]),
-        .target(name: "VRockNavigationUIKitSupport", dependencies: ["VRockNavigationUIKit", "VRockNavigationCoreSupport"]),
-        .target(name: "VRockNavigationVoiceSupport", dependencies: ["VRockNavigationVoice", "VRockNavigationCoreSupport", "VRockNavigationResources"]),
-        .target(name: "VRockNavigationSpeedLimitsOSMSupport", dependencies: ["VRockNavigationSpeedLimitsOSM", "VRockNavigationCoreSupport", "VRockNavigationLicenseSupport", "VRockNavigationNetworkingSupport", .product(name: "Moya", package: "Moya")]),
+        .target(
+            name: "VRockNavigationCoreSupport",
+            dependencies: [
+                "VRockNavigationCore",
+                "VRockNavigationLicenseSupport",
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationLicenseSupport",
+            dependencies: [
+                "VRockNavigationLicense",
+                "VRockNavigationNetworkingSupport",
+                "VRockNavigationBuildConfiguration",
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationRoutingOSRMSupport",
+            dependencies: [
+                "VRockNavigationRoutingOSRM",
+                "VRockNavigationCoreSupport",
+                "VRockNavigationLicenseSupport",
+                "VRockNavigationNetworkingSupport",
+                .product(name: "Moya", package: "moya"),
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationRoutingGoogleSupport",
+            dependencies: [
+                "VRockNavigationRoutingGoogle",
+                "VRockNavigationCoreSupport",
+                "VRockNavigationLicenseSupport",
+                "VRockNavigationNetworkingSupport",
+                .product(name: "Moya", package: "moya"),
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationMapLibreSupport",
+            dependencies: [
+                "VRockNavigationMapLibre",
+                "VRockNavigationCoreSupport",
+                .product(name: "MapLibre", package: "maplibre-gl-native-distribution"),
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationGoogleMapsSupport",
+            dependencies: [
+                "VRockNavigationGoogleMaps",
+                "VRockNavigationCoreSupport",
+                .product(name: "GoogleMaps", package: "ios-maps-sdk"),
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationSwiftUISupport",
+            dependencies: [
+                "VRockNavigationSwiftUI",
+                "VRockNavigationCoreSupport",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationUIKitSupport",
+            dependencies: [
+                "VRockNavigationUIKit",
+                "VRockNavigationCoreSupport",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationVoiceSupport",
+            dependencies: [
+                "VRockNavigationVoice",
+                "VRockNavigationCoreSupport",
+                "VRockNavigationResources",
+            ]
+        ),
+        .target(
+            name: "VRockNavigationSpeedLimitsOSMSupport",
+            dependencies: [
+                "VRockNavigationSpeedLimitsOSM",
+                "VRockNavigationCoreSupport",
+                "VRockNavigationLicenseSupport",
+                "VRockNavigationNetworkingSupport",
+                .product(name: "Moya", package: "moya"),
+            ]
+        ),
+        .target(
+            name: "VRockNavigationNetworkingSupport",
+            dependencies: [
+                "VRockNavigationNetworking",
+                .product(name: "Moya", package: "moya"),
+                .product(name: "Alamofire", package: "alamofire"),
+            ]
+        ),
         .binaryTarget(
             name: "VRockNavigationCore",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationCore.xcframework.zip",
-            checksum: "36b1216b918c2a3e46ac6b60d7594f52a47e58ac136dbeb4d9bedadc75fffa21"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationCore.xcframework.zip",
+            checksum: "644fc0fd3d1a265475ec9855b3cc19c948398bf6f60610b75ba07562f85ee997"
         ),
         .binaryTarget(
             name: "VRockNavigationLicense",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationLicense.xcframework.zip",
-            checksum: "4450cd93a49df56a9bb15db7970ddf6de519410d578e16974c62669391e5d8ff"
-        ),
-        .binaryTarget(
-            name: "VRockNavigationNetworking",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationNetworking.xcframework.zip",
-            checksum: "9dff9f5686b41d719cc153d88e028404250bb369affa99410521785e33c9eff0"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationLicense.xcframework.zip",
+            checksum: "7c0611c852efffeb5c460903078238ae7441822fef3665151e58005262af64b0"
         ),
         .binaryTarget(
             name: "VRockNavigationRoutingOSRM",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationRoutingOSRM.xcframework.zip",
-            checksum: "3e2fcad1af223fc2755f3d48b91834d6e1a55e19eb0efcd9befeab1ffb86f8f3"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationRoutingOSRM.xcframework.zip",
+            checksum: "e5ea016ef1e8e6cdba7f509ba6091569536ca28569afa86670ba139f3e1c2566"
         ),
         .binaryTarget(
             name: "VRockNavigationRoutingGoogle",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationRoutingGoogle.xcframework.zip",
-            checksum: "61cbfef423b65b8717f80b3f98c944a407a106ab97e686e0aaceeef0381a0903"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationRoutingGoogle.xcframework.zip",
+            checksum: "0e55bd877484eb5bb76d400aa05c3c07bfd1066f5204623a2ca36e4ca9e66137"
         ),
         .binaryTarget(
             name: "VRockNavigationMapLibre",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationMapLibre.xcframework.zip",
-            checksum: "345e06426428525af14f0fcd7b8b2ccdf3fcddeea275bff98590ce478d83ad0d"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationMapLibre.xcframework.zip",
+            checksum: "baa86b4adf532fed4e6e6d7df0df6db2020c7be98a314dfa2d8c286b6926d8a6"
         ),
         .binaryTarget(
             name: "VRockNavigationGoogleMaps",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationGoogleMaps.xcframework.zip",
-            checksum: "4aa13490cc54553c1919b07e8fcfb63e887c8a40cf1f42a785f879381bf0e1a6"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationGoogleMaps.xcframework.zip",
+            checksum: "a4efee9d53cf322d9875db20aaa50df377fd2cd5beb904a84ac4db1d7a880783"
         ),
         .binaryTarget(
             name: "VRockNavigationSwiftUI",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationSwiftUI.xcframework.zip",
-            checksum: "6190a78ffc9146adcf9946054b6d689d94d16a162483ed5a745781089ff00bdc"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationSwiftUI.xcframework.zip",
+            checksum: "3e6bc0c911ff39f34fd8ed04e394933847ea884235268c767b09955e3896eb59"
         ),
         .binaryTarget(
             name: "VRockNavigationUIKit",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationUIKit.xcframework.zip",
-            checksum: "cf0b63ce34fbf6c3ffa88a39f4472690f4f26f94cdb9602723160ca660f2a2fd"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationUIKit.xcframework.zip",
+            checksum: "0d3bb22b8c9205235454a71724a731246a9e434de59602660b4dbeec51260324"
         ),
         .binaryTarget(
             name: "VRockNavigationVoice",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationVoice.xcframework.zip",
-            checksum: "b82e2aef098c3b8f5a5bac5a2bbc13a8f973e328c24eb20f711f75059061e790"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationVoice.xcframework.zip",
+            checksum: "569596e7d123d69ae58d0a9c431edd8e51e7f7161877455fb892b4b2c77a4b39"
         ),
         .binaryTarget(
             name: "VRockNavigationSpeedLimitsOSM",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.0/VRockNavigationSpeedLimitsOSM.xcframework.zip",
-            checksum: "ab1e85ac99def2dbbbe9ea72f9e89fac8e0da1877b9101a783b330ab513c7320"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationSpeedLimitsOSM.xcframework.zip",
+            checksum: "c2b78fde78ba7c9c1b07656bdd9eaef3bf180114c3538d8768a8cb9704fbf5e5"
+        ),
+        .binaryTarget(
+            name: "VRockNavigationNetworking",
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationNetworking.xcframework.zip",
+            checksum: "eb8ef3eb8cb72f513b929c91a6ac5a5789bb89b512237ddf934b770a70e12126"
         ),
     ]
 )

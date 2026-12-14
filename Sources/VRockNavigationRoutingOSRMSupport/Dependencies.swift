@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationRoutingOSRM binary.
+// Links the dependencies for VRockNavigationRoutingOSRM.

@@ -1,1 +1,1 @@
-// Bundled map styles and localizations for the binary modules.
+// Packages the compiled map styles and localization bundles.

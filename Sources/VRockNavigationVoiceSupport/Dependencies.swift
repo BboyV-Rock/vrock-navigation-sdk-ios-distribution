@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationVoice binary.
+// Links the dependencies for VRockNavigationVoice.

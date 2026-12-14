@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationUIKit binary.
+// Links the dependencies for VRockNavigationUIKit.

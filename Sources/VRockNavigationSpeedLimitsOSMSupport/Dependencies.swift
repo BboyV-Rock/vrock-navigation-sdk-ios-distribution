@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationSpeedLimitsOSM binary.
+// Links the dependencies for VRockNavigationSpeedLimitsOSM.

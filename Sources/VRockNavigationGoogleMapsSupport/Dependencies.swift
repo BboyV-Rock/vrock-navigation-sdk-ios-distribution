@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationGoogleMaps binary.
+// Links the dependencies for VRockNavigationGoogleMaps.

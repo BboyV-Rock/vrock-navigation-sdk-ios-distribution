@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationCore binary.
+// Links the dependencies for VRockNavigationCore.

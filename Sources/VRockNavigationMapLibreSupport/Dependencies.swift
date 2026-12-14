@@ -1,1 +1,1 @@
-// SwiftPM dependencies for the VRockNavigationMapLibre binary.
+// Links the dependencies for VRockNavigationMapLibre.
