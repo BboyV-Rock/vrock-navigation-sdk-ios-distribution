@@ -135,58 +135,58 @@ let package = Package(
         ),
         .binaryTarget(
             name: "VRockNavigationCore",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationCore.xcframework.zip",
-            checksum: "644fc0fd3d1a265475ec9855b3cc19c948398bf6f60610b75ba07562f85ee997"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationCore.xcframework.zip",
+            checksum: "141d66260b87d770d540ddaa0322302707aae61f78bcd04365d6a2d309c60281"
         ),
         .binaryTarget(
             name: "VRockNavigationLicense",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationLicense.xcframework.zip",
-            checksum: "7c0611c852efffeb5c460903078238ae7441822fef3665151e58005262af64b0"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationLicense.xcframework.zip",
+            checksum: "d6a630e4c731e000315bffe5f909c3170e263fdbe61dc06074753b8c739753f9"
         ),
         .binaryTarget(
             name: "VRockNavigationRoutingOSRM",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationRoutingOSRM.xcframework.zip",
-            checksum: "e5ea016ef1e8e6cdba7f509ba6091569536ca28569afa86670ba139f3e1c2566"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationRoutingOSRM.xcframework.zip",
+            checksum: "f329020de2a671cd51fa55bd576011ef904cbaa1870928904616601fbbe0868e"
         ),
         .binaryTarget(
             name: "VRockNavigationRoutingGoogle",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationRoutingGoogle.xcframework.zip",
-            checksum: "0e55bd877484eb5bb76d400aa05c3c07bfd1066f5204623a2ca36e4ca9e66137"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationRoutingGoogle.xcframework.zip",
+            checksum: "485cf4f7c3505f6cb24e7cf7d1f1d391a4c44e0e8ee9094f6d18bcd667683a10"
         ),
         .binaryTarget(
             name: "VRockNavigationMapLibre",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationMapLibre.xcframework.zip",
-            checksum: "baa86b4adf532fed4e6e6d7df0df6db2020c7be98a314dfa2d8c286b6926d8a6"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationMapLibre.xcframework.zip",
+            checksum: "ba943cdce8693eb220d36ad85a2fc8999256ac7b9e4452d3a1541800120ea1a7"
         ),
         .binaryTarget(
             name: "VRockNavigationGoogleMaps",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationGoogleMaps.xcframework.zip",
-            checksum: "a4efee9d53cf322d9875db20aaa50df377fd2cd5beb904a84ac4db1d7a880783"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationGoogleMaps.xcframework.zip",
+            checksum: "a85c3fb84be493c40ab6ed9e0268041a47affa0483154478b12257099df39a69"
         ),
         .binaryTarget(
             name: "VRockNavigationSwiftUI",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationSwiftUI.xcframework.zip",
-            checksum: "3e6bc0c911ff39f34fd8ed04e394933847ea884235268c767b09955e3896eb59"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationSwiftUI.xcframework.zip",
+            checksum: "5a774c0cbf2ae6988f94dc9a9d028b72f376c2d370048d569007f2ed6481d8ed"
         ),
         .binaryTarget(
             name: "VRockNavigationUIKit",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationUIKit.xcframework.zip",
-            checksum: "0d3bb22b8c9205235454a71724a731246a9e434de59602660b4dbeec51260324"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationUIKit.xcframework.zip",
+            checksum: "62f4d4089a556485cc1f5b5b9672c441d7dfbaba259f0961f2eac2546e1399d7"
         ),
         .binaryTarget(
             name: "VRockNavigationVoice",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationVoice.xcframework.zip",
-            checksum: "569596e7d123d69ae58d0a9c431edd8e51e7f7161877455fb892b4b2c77a4b39"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationVoice.xcframework.zip",
+            checksum: "5b48bb70b7750120b28b690344a6b19cb87ec56d3385f546ec76dd6c2572196f"
         ),
         .binaryTarget(
             name: "VRockNavigationSpeedLimitsOSM",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationSpeedLimitsOSM.xcframework.zip",
-            checksum: "c2b78fde78ba7c9c1b07656bdd9eaef3bf180114c3538d8768a8cb9704fbf5e5"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationSpeedLimitsOSM.xcframework.zip",
+            checksum: "d9e9a9b0c1064c043a5435855cdd7f3aeb64eca994c0d424a73469cd5e908efb"
         ),
         .binaryTarget(
             name: "VRockNavigationNetworking",
-            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.1/VRockNavigationNetworking.xcframework.zip",
-            checksum: "eb8ef3eb8cb72f513b929c91a6ac5a5789bb89b512237ddf934b770a70e12126"
+            url: "https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution/releases/download/0.1.2/VRockNavigationNetworking.xcframework.zip",
+            checksum: "cdf07feab5ab4bdd77af02c86b8438d4d7fce8c1a16f6283c2f754207c680665"
         ),
     ]
 )
