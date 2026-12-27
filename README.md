@@ -10,9 +10,11 @@ The public Swift package for VRock Navigation. It provides turn-by-turn navigati
 
 You can download the package and evaluate routing in Debug without a VRock activation key or access to the private SDK repository. Release apps require an iOS activation key registered to their bundle identifier. Google Maps and Google Routes require your own Google API key.
 
+Starting with 0.1.3, the SDK uses `https://api.vrocknavigation.com/v1/licenses/activate` and the new signing public key. For release builds, issue an activation key for your app in the [VRock cabinet](https://vrocknavigation.com/cabinet/). Activation keys issued on Render belong to a separate database.
+
 ## Add the package
 
-In Xcode, choose **File → Add Package Dependencies** and enter the package URL. Select release `0.1.2` and add the products used by your app target.
+In Xcode, choose **File → Add Package Dependencies** and enter the package URL. Select release `0.1.3` and add the products used by your app target.
 
 ```text
 https://github.com/BboyV-Rock/vrock-navigation-sdk-ios-distribution.git
